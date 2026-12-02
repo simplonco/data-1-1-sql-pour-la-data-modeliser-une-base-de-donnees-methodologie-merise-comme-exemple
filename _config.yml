@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "1.1 SQL pour la Data - Modéliser une base de données (Méthodologie MERISE comme exemple)"
+description: "Découvre la méthode MERISE et ses trois modèles (MCD, MLD, MPD) pour modéliser une base de données et la rendre exploitable dans un SGBD."
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
